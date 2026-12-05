@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card.svg">
-  <img src="assets/card.svg" width="100%" alt="ZnOw01: cs student. Always building things, breaking things and learning a bit more every day. 9 repos, 11 stars, 366 yearly contributions, 7 followers, and a 52-week activity chart.">
+  <img src="assets/card.svg" width="100%" alt="ZnOw01: cs student. Always building things, breaking things and learning a bit more every day. 9 repos, 11 stars, 367 yearly contributions, 7 followers, and a 52-week activity chart.">
 </picture>
 
 <picture>
