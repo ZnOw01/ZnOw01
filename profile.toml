@@ -1,0 +1,32 @@
+# Owner profile content. Repositories, languages, tools, and activity
+# are discovered live from the GitHub API by scripts/build.py.
+
+[profile]
+user = "ZnOw01"
+alias = "Pumpkin"
+role = "CS STUDENT"
+mode = "BUILD · BREAK · LEARN"
+bio = "MMMMMmmmmm..."
+reading = "CODE · LANGUAGES · TOOLS · LINUX"
+tagline = "Always building things, breaking things and learning a bit more every day."
+sync_note = "AUTO-SYNCED EVERY 6H"
+
+[[now]]
+label = "BUILDING"
+items = ["New projects"]
+
+[[now]]
+label = "READING ABOUT"
+items = ["Programming", "Programming languages", "Tools", "Linux"]
+
+[[offline]]
+label = "VIDEO GAMES"
+items = []
+
+[[offline]]
+label = "BOOKS"
+items = ["Programming", "Classic literature"]
+
+[[offline]]
+label = "LEARNING"
+items = ["English"]
