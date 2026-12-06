@@ -3,13 +3,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card.svg">
-  <img src="assets/card.svg" width="100%" alt="ZnOw01: cs student. Always building things, breaking things and learning a bit more every day. 9 repos, 11 stars, 367 yearly contributions, 7 followers, and a 52-week activity chart.">
+  <img src="assets/card.svg" width="100%" alt="ZnOw01: cs student. Always building things, breaking things and learning a bit more every day. 9 repos, 11 stars, 371 yearly contributions, 7 followers, and a 52-week activity chart.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack.svg">
-  <img src="assets/stack.svg" width="100%" alt="Stack detected from public repositories — Languages: Python, TypeScript, JavaScript, QML, CSS; Tools: GitHub Actions, Astro, Bun, Docker, Prettier, pyproject, pytest, shadcn/ui, tsc, uv, Vitest.">
+  <img src="assets/stack.svg" width="100%" alt="Stack detected from public repositories — Languages: Python, TypeScript, JavaScript, QML, CSS; Tools: GitHub Actions, Cargo.">
 </picture>
 
 <picture>
@@ -23,7 +23,7 @@
 <sub>2 original projects · newest push first</sub>
 
 <p>
-  <a href="https://github.com/ZnOw01/Ryliox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/Ryliox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/Ryliox.svg"><img src="assets/projects/Ryliox.svg" width="49%" alt="Ryliox (original): Your O&#x27;Reilly Learning library, yours to keep. (Python, TypeScript, CSS · 4 stars)"></picture></a>
+  <a href="https://github.com/ZnOw01/LyraBooks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/LyraBooks-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/LyraBooks.svg"><img src="assets/projects/LyraBooks.svg" width="49%" alt="LyraBooks (original): Native Rust desktop app (anomalyco/rune) to export O&#x27;Reilly Learning books to EPUB 3 and PDF (Python, TypeScript, CSS · 4 stars)"></picture></a>
   <a href="https://github.com/ZnOw01/Veilleuse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/Veilleuse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/Veilleuse.svg"><img src="assets/projects/Veilleuse.svg" width="49%" alt="Veilleuse (original): Native Omarchy bar widget for safe brightness, night-light, and schedule controls (Python, JavaScript, QML · 2 stars)"></picture></a>
 </p>
 
