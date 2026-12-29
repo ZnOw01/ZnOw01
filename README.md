@@ -35,12 +35,12 @@
 <summary><strong>Forks &amp; Experiments (7)</strong> — 7 public forks, newest push first</summary>
 
 <p>
-  <a href="https://github.com/ZnOw01/SnowBooks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/SnowBooks-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/SnowBooks.svg"><img src="assets/projects/SnowBooks.svg" width="49%" alt="SnowBooks (fork of readest/readest): Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience. (TypeScript, Rust, Lua)"></picture></a>
+  <a href="https://github.com/ZnOw01/Primrose"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/Primrose-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/Primrose.svg"><img src="assets/projects/Primrose.svg" width="49%" alt="Primrose (fork of Eglantine-Community/Eglantine): VERY experimental Nintendo Switch 2 emulator (C++, Kotlin, Python · 3 stars)"></picture></a>
   <a href="https://github.com/ZnOw01/Pomegranate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/Pomegranate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/Pomegranate.svg"><img src="assets/projects/Pomegranate.svg" width="49%" alt="Pomegranate (fork of zortos293/Lichii): VERY experimental Nintendo Switch 2 emulator (C++, Kotlin · 2 stars)"></picture></a>
 </p>
 
 <p>
-  <a href="https://github.com/ZnOw01/Primrose"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/Primrose-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/Primrose.svg"><img src="assets/projects/Primrose.svg" width="49%" alt="Primrose (fork of Eglantine-Community/Eglantine): VERY experimental Nintendo Switch 2 emulator (C++, Kotlin · 3 stars)"></picture></a>
+  <a href="https://github.com/ZnOw01/SnowBooks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/SnowBooks-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/SnowBooks.svg"><img src="assets/projects/SnowBooks.svg" width="49%" alt="SnowBooks (fork of readest/readest): Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience. (TypeScript, Rust, Lua)"></picture></a>
   <a href="https://github.com/ZnOw01/PumpkinPS5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/PumpkinPS5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/PumpkinPS5.svg"><img src="assets/projects/PumpkinPS5.svg" width="49%" alt="PumpkinPS5 (fork of boykopovar/AnyPS5): Tool for automatic PS5 executables porting to Linux and Windows (C++, Python, CMake)"></picture></a>
 </p>
 
