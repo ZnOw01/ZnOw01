@@ -35,8 +35,8 @@
 <summary><strong>Forks &amp; Experiments (7)</strong> — 7 public forks, newest push first</summary>
 
 <p>
-  <a href="https://github.com/ZnOw01/Primrose"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/Primrose-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/Primrose.svg"><img src="assets/projects/Primrose.svg" width="49%" alt="Primrose (fork of Eglantine-Community/Eglantine): VERY experimental Nintendo Switch 2 emulator (C++, Kotlin, Python · 3 stars)"></picture></a>
   <a href="https://github.com/ZnOw01/Pomegranate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/Pomegranate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/Pomegranate.svg"><img src="assets/projects/Pomegranate.svg" width="49%" alt="Pomegranate (fork of zortos293/Lichii): VERY experimental Nintendo Switch 2 emulator (C++, Kotlin · 2 stars)"></picture></a>
+  <a href="https://github.com/ZnOw01/Primrose"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/Primrose-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/Primrose.svg"><img src="assets/projects/Primrose.svg" width="49%" alt="Primrose (fork of Eglantine-Community/Eglantine): VERY experimental Nintendo Switch 2 emulator (C++, Kotlin, Python · 3 stars)"></picture></a>
 </p>
 
 <p>
